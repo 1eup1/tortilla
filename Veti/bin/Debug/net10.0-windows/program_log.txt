@@ -1,0 +1,821 @@
+﻿===================================
+Program pokrenut: 2026-06-02 15:09:02
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Dogodila se greška:
+The process cannot access the file 'C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\generirani_izvjestaji.csv' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.StreamWriter.ValidateArgsAndOpenPath(String path, Boolean append, Int32 bufferSize)
+   at System.IO.File.WriteAllLines(String path, IEnumerable`1 contents, Encoding encoding)
+   at Program.SpremiRezultate(String filePath, List`1 rezultati) in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 1258
+   at Program.Main() in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 173
+   at Program.Main() in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 222
+===================================
+Program pokrenut: 2026-06-02 15:09:55
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 1
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+ESC pritisnut. Panic prekid je aktiviran.
+Izvršavanje je prekinuto panic tipkom ESC.
+===================================
+Program pokrenut: 2026-06-02 15:12:39
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Korisnik je odustao od odabira objekta. Program se prekida.
+===================================
+Program pokrenut: 2026-06-02 15:13:07
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 1
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10058016
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10058016
+Rezultat spremljen: EURO DELIKATESE / 10058016
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-02 15:14:22
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 1
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10058020
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10058020
+Rezultat spremljen: EURO DELIKATESE / 10058020
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-02 15:18:40
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 3
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+EU rezultat spremljen: A.I.A. AGRICOLA ITALIANA ALIMENTARE / prazno
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10058032
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10058032
+Rezultat spremljen: EURO DELIKATESE / 10058032
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+EU rezultat spremljen: MCI d.o.o. / prazno
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-02 15:23:02
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 3
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+EU rezultat spremljen: A.I.A. AGRICOLA ITALIANA ALIMENTARE / prazno
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10058186
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10058186
+Rezultat spremljen: EURO DELIKATESE / 10058186
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+EU rezultat spremljen: MCI d.o.o. / prazno
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-02 15:37:32
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 3
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10058528
+Dohvaćen EU broj izvještaja: dEU-10058528
+EU rezultat spremljen: A.I.A. AGRICOLA ITALIANA ALIMENTARE / dEU-10058528
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+ESC pritisnut. Panic prekid je aktiviran.
+Izvršavanje je prekinuto panic tipkom ESC.
+===================================
+Program pokrenut: 2026-06-02 15:40:35
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 3
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10058528
+Dohvaćen EU broj izvještaja: dEU-10058528
+EU rezultat spremljen: A.I.A. AGRICOLA ITALIANA ALIMENTARE / dEU-10058528
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10058541
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10058541
+Rezultat spremljen: EURO DELIKATESE / 10058541
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+ESC pritisnut. Panic prekid je aktiviran.
+Izvršavanje je prekinuto panic tipkom ESC.
+===================================
+Program pokrenut: 2026-06-02 15:54:27
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 3
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Nakon prvog uspješnog unosa sortiram izvještaje po stupcu 'Vrijeme slanja najave pošiljke'...
+Sortiranje po stupcu 'Vrijeme slanja najave pošiljke' je primijenjeno.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10059156
+Dohvaćen EU broj izvještaja: dEU-10059156
+EU rezultat spremljen: A.I.A. AGRICOLA ITALIANA ALIMENTARE / dEU-10059156
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10059157
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10059157
+Rezultat spremljen: EURO DELIKATESE / 10059157
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+ESC pritisnut. Panic prekid je aktiviran.
+Izvršavanje je prekinuto panic tipkom ESC.
+===================================
+Program pokrenut: 2026-06-02 15:57:29
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Učitano redova: 3
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Nakon prvog uspješnog unosa sortiram izvještaje po stupcu 'Vrijeme slanja najave pošiljke' dva puta, tako da najnoviji izvještaj bude na vrhu...
+Sortiranje po vremenu slanja, klik 1/2...
+Sortiranje po vremenu slanja, klik 2/2...
+Sortiranje po stupcu 'Vrijeme slanja najave pošiljke' je primijenjeno dva puta. Najnoviji izvještaj bi trebao biti na vrhu.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10059168
+Dohvaćen EU broj izvještaja: dEU-10059168
+EU rezultat spremljen: A.I.A. AGRICOLA ITALIANA ALIMENTARE / dEU-10059168
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: EURO DELIKATESE D.O.O.
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10059169
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10059169
+Rezultat spremljen: EURO DELIKATESE / 10059169
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10059170
+Dohvaćen EU broj izvještaja: dEU-10059170
+EU rezultat spremljen: MCI d.o.o. / dEU-10059170
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-03 09:29:10
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+Dogodila se greška:
+Pošiljatelj 'Dr. Oetker Poland Sp. o.o.' nema MaterijalValue u configu.
+   at Program.ValidirajPosiljateljaZaUnos(PosiljateljConfig posiljatelj) in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 669
+   at Program.KreirajPodatkeIzDnevnogUnosa(AppConfig config, List`1 unosi) in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 694
+   at Program.Main() in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 104
+===================================
+Program pokrenut: 2026-06-03 09:35:44
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+ESC pritisnut. Panic prekid je aktiviran.
+Izvršavanje je prekinuto panic tipkom ESC.
+===================================
+Program pokrenut: 2026-06-03 09:35:52
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+Učitano redova za obradu iz dnevnog prozora: 3
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+Dogodila se greška:
+The process cannot access the file 'C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\generirani_izvjestaji.csv' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.StreamWriter.ValidateArgsAndOpenPath(String path, Boolean append, Int32 bufferSize)
+   at System.IO.File.WriteAllLines(String path, IEnumerable`1 contents, Encoding encoding)
+   at Program.SpremiRezultate(String filePath, List`1 rezultati) in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 1714
+   at Program.Main() in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 213
+   at Program.Main() in C:\Users\kmiletic\source\repos\Veti\Veti\Program.cs:line 263
+===================================
+Program pokrenut: 2026-06-03 09:37:28
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+Učitano redova za obradu iz dnevnog prozora: 3
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 3000
+Vrsta materijala value: 23
+Materijal value: 178
+LOT: GAV
+KG: 10
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: Nova pošiljka
+Naziv pošiljatelja: GAVRILOVIĆ - Petrinja
+Broj izvještaja: Nova pošiljka
+Rezultat spremljen: GAVRILOVIĆ - Petrinja / Nova pošiljka
+HR prozorčić zatvoren nakon spremanja izvještaja.
+Nakon prvog uspješnog unosa sortiram izvještaje po stupcu 'Vrijeme slanja najave pošiljke' dva puta, tako da najnoviji izvještaj bude na vrhu...
+Sortiranje po vremenu slanja, klik 1/2...
+Sort link nije pronađen preko href selektora. Pokušavam direktni ASP.NET __doPostBack...
+Sortiranje po vremenu slanja, klik 2/2...
+Sort link nije pronađen preko href selektora. Pokušavam direktni ASP.NET __doPostBack...
+Upozorenje: nije moguće pokrenuti sortiranje po vremenu slanja.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+===================================
+Program pokrenut: 2026-06-03 09:39:12
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+Učitano redova za obradu iz dnevnog prozora: 3
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 3000
+Vrsta materijala value: 23
+Materijal value: 178
+LOT: 1
+KG: 13
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10060626
+Naziv pošiljatelja: GAVRILOVIĆ - Petrinja
+Broj izvještaja: 10060626
+Rezultat spremljen: GAVRILOVIĆ - Petrinja / 10060626
+HR prozorčić zatvoren nakon spremanja izvještaja.
+Nakon prvog uspješnog unosa sortiram izvještaje po stupcu 'Vrijeme slanja najave pošiljke' dva puta, tako da najnoviji izvještaj bude na vrhu...
+Sortiranje po vremenu slanja, klik 1/2...
+Sortiranje po vremenu slanja, klik 2/2...
+Sortiranje po stupcu 'Vrijeme slanja najave pošiljke' je primijenjeno dva puta. Najnoviji izvještaj bi trebao biti na vrhu.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10060627
+Dohvaćen EU broj izvještaja: dEU-10060627
+EU rezultat spremljen: EUROSER SP.ZO.O. / dEU-10060627
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10060629
+Dohvaćen EU broj izvještaja: dEU-10060629
+EU rezultat spremljen: NAGEL AUSTRIA GMBH / dEU-10060629
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-03 09:43:56
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+Učitano redova za obradu iz dnevnog prozora: 3
+Login forma postoji. Radim prijavu...
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 10872
+Vrsta materijala value: 23
+Materijal value: 41
+LOT: 123
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10060659
+Naziv pošiljatelja: EURO DELIKATESE
+Broj izvještaja: 10060659
+Rezultat spremljen: EURO DELIKATESE / 10060659
+HR prozorčić zatvoren nakon spremanja izvještaja.
+Nakon prvog uspješnog unosa sortiram izvještaje po stupcu 'Vrijeme slanja najave pošiljke' dva puta, tako da najnoviji izvještaj bude na vrhu...
+Sortiranje po vremenu slanja, klik 1/2...
+Sortiranje po vremenu slanja, klik 2/2...
+Sortiranje po stupcu 'Vrijeme slanja najave pošiljke' je primijenjeno dva puta. Najnoviji izvještaj bi trebao biti na vrhu.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 1349
+Vrsta materijala value: 25
+Materijal value: 52
+LOT: 123
+KG: 1
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10060663
+Naziv pošiljatelja: MESO-RAD
+Broj izvještaja: 10060663
+Rezultat spremljen: MESO-RAD / 10060663
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10060665
+Dohvaćen EU broj izvještaja: dEU-10060665
+EU rezultat spremljen: Rupp Austria GmbH / dEU-10060665
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx
+===================================
+Program pokrenut: 2026-06-03 09:47:27
+Log datoteka: C:\Users\kmiletic\source\repos\Veti\Veti\bin\Debug\net10.0-windows\program_log.txt
+===================================
+Panic tipka aktivna: pritisni ESC za trenutni prekid izvršavanja.
+Učitano pošiljatelja iz configa: 15
+Učitano redova za obradu iz dnevnog prozora: 2
+Login forma postoji. Radim prijavu...
+Prijava izvršena.
+Odabran objekt u početnom prozoru: Rugvica / value='262'.
+Otvaram drugi link...
+Odabirem objekt na stranici: Rugvica...
+Odabran objekt: Rugvica s value='262'.
+-----------------------------------
+Obrađujem red: EU
+Otvaram EU unos...
+Čekam da se otvori EU prozor...
+EU prozor otvoren.
+Popunjavam EU unos...
+Osnovni EU podaci uneseni.
+Otvorena EU polja za materijal.
+EU materijal popunjen.
+EU stavka dodana.
+Spremam EU izvještaj...
+Browser dialog: Izvještaj je uspješno pohranjen
+EU izvještaj spremljen.
+Nakon prvog uspješnog unosa sortiram izvještaje po stupcu 'Vrijeme slanja najave pošiljke' dva puta, tako da najnoviji izvještaj bude na vrhu...
+Sortiranje po vremenu slanja, klik 1/2...
+Sortiranje po vremenu slanja, klik 2/2...
+Sortiranje po stupcu 'Vrijeme slanja najave pošiljke' je primijenjeno dva puta. Najnoviji izvještaj bi trebao biti na vrhu.
+Tražim prvi EU izvještaj u tablici za dohvat broja pošiljke...
+Otvoren EU izvještaj iz tablice. Čitam broj pošiljke...
+EU label tekst: Pošiljka iz EU - dEU-10060696
+Dohvaćen EU broj izvještaja: dEU-10060696
+EU rezultat spremljen: MCI d.o.o. / dEU-10060696
+Zatvaram EU prozorčić nakon spremanja rezultata u CSV...
+EU prozorčić zatvoren nakon spremanja izvještaja u CSV.
+-----------------------------------
+Obrađujem red: HR
+Otvaram HR unos. Pokušaj 1/3...
+HR unos otvoren.
+Popunjavam HR unos...
+Kliknut gumb za dodavanje dolaznog materijala.
+ID pošiljatelja: 3000
+Vrsta materijala value: 23
+Materijal value: 178
+LOT: GAVRILOVIĆ D.O.O.
+KG: 123
+Klikam dodavanje materijala...
+Čekam gumb za spremanje izvještaja...
+Klikam spremanje izvještaja...
+Čekam broj pošiljke...
+Dohvaćen broj pošiljke: 10060698
+Naziv pošiljatelja: GAVRILOVIĆ - Petrinja
+Broj izvještaja: 10060698
+Rezultat spremljen: GAVRILOVIĆ - Petrinja / 10060698
+HR prozorčić zatvoren nakon spremanja izvještaja.
+-----------------------------------
+Svi podaci su obrađeni.
+Izlazna tablica: generirani_izvjestaji.csv
+Trenutni URL: https://stoka.mps.hr/Vetis/Veti2/frmV2IzvjestajObjekti.aspx

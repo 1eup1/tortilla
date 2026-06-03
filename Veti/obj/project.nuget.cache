@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Pn2pVMVOR74=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kmiletic\\source\\repos\\Veti\\Veti\\Veti.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kmiletic\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
+    "C:\\Users\\kmiletic\\.nuget\\packages\\microsoft.playwright\\1.60.0\\microsoft.playwright.1.60.0.nupkg.sha512",
+    "C:\\Users\\kmiletic\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

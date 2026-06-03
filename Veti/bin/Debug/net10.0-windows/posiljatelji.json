@@ -1,0 +1,174 @@
+{
+  "postavke": {
+    "euDatum": "AUTO_DANAS",
+    "euVrijeme": "AUTO_08_00_DO_11_55_KORAK_5_MINUTA",
+    "napomena": "Datum i vrijeme EU pošiljki program generira automatski pri pokretanju programa."
+  },
+  "posiljatelji": [
+    {
+      "sifra": "EU_A_I_A_AGRICOLA_ITALIANA_ALIMENTARE",
+      "naziv": "A.I.A. AGRICOLA ITALIANA ALIMENTARE",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "36",
+      "adresa": "Piazzale Apollinare Veronesi 1, Italy",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "41",
+      "defaultLot": "A.I.A. AGRICOLA ITALIANA ALIMENTARE"
+    },
+    {
+      "sifra": "HR_EURO_DELIKATESE_D_O_O",
+      "naziv": "EURO DELIKATESE D.O.O.",
+      "tip": "HR",
+      "idPosiljateljaValue": "10872",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "41",
+      "defaultLot": "EURO DELIKATESE D.O.O."
+    },
+    {
+      "sifra": "EU_EUROSER_SP_ZO_O",
+      "naziv": "EUROSER SP.ZO.O.",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "71",
+      "adresa": "Ul. Geologiczna 20, 02-246 Warsaw, Poland",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "179",
+      "defaultLot": "EUROSER SP.ZO.O."
+    },
+    {
+      "sifra": "HR_GAVRILOVIC_D_O_O",
+      "naziv": "GAVRILOVIĆ D.O.O.",
+      "tip": "HR",
+      "idPosiljateljaValue": "3000",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "178",
+      "defaultLot": "GAVRILOVIĆ D.O.O."
+    },
+    {
+      "sifra": "HR_KONZUM_PLUS_D_O_O",
+      "naziv": "KONZUM PLUS D.O.O.",
+      "tip": "HR",
+      "idPosiljateljaValue": "1047",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "41",
+      "defaultLot": "KONZUM PLUS D.O.O."
+    },
+    {
+      "sifra": "EU_MCI_D_O_O",
+      "naziv": "MCI d.o.o.",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "14",
+      "adresa": "2C Visoka Glavica, Široki Brijeg 88220, Bosnia & Herzegovina",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "179",
+      "defaultLot": "MCI d.o.o."
+    },
+    {
+      "sifra": "HR_MESNA_INDUSTRIJA_RAVLIC_D_O_O",
+      "naziv": "MESNA INDUSTRIJA RAVLIĆ D.O.O.",
+      "tip": "HR",
+      "idPosiljateljaValue": "1243",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "41",
+      "defaultLot": "MESNA INDUSTRIJA RAVLIĆ D.O.O."
+    },
+    {
+      "sifra": "HR_MESO_RAD_D_D",
+      "naziv": "MESO RAD D.D.",
+      "tip": "HR",
+      "idPosiljateljaValue": "1349",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "25",
+      "materijalValue": "52",
+      "defaultLot": "MESO RAD D.D."
+    },
+    {
+      "sifra": "EU_NAGEL_AUSTRIA_GMBH",
+      "naziv": "NAGEL AUSTRIA GMBH",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "10",
+      "adresa": "Sternweg 1, 8141 Zettling, Austria",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "179",
+      "defaultLot": "NAGEL AUSTRIA GMBH"
+    },
+    {
+      "sifra": "HR_ZMH_HORVAT",
+      "naziv": "ZMH HORVAT",
+      "tip": "HR",
+      "idPosiljateljaValue": "1341",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "44",
+      "defaultLot": "NARODNI TRGOVAČKI LANAC D.O.O."
+    },
+    {
+      "sifra": "EU_RUPP",
+      "naziv": "Rupp Austria GmbH",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "10",
+      "adresa": "Krüzastraße 8, 6912 Hörbranz, Austria",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "179",
+      "defaultLot": "NARODNI TRGOVAČKI LANAC D.O.O."
+    },
+    {
+      "sifra": "EU_CASEIFICI",
+      "naziv": "Caseifici Granterre Spa",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "36",
+      "adresa": "Via Polonia, 30-33, 41122 Modena MO, Italy",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "179",
+      "defaultLot": "NARODNI TRGOVAČKI LANAC D.O.O."
+    },
+    {
+      "sifra": "EU_NORDIC_SEAFOOD_A_S",
+      "naziv": "Nordic Seafood A/S",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "22",
+      "adresa": "Søren Nordbysvej 15, 9850 Hirtshals, Denmark",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "44",
+      "defaultLot": "NORDIC SEAFOOD A/S"
+    },
+    {
+      "sifra": "HR_PODRAVKA_D_D",
+      "naziv": "PODRAVKA D.D.",
+      "tip": "HR",
+      "idPosiljateljaValue": "497",
+      "zemljaValue": "",
+      "adresa": "",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "178",
+      "defaultLot": "PODRAVKA D.D."
+    },
+    {
+      "sifra": "EU_DR_OETKER_D_O_O",
+      "naziv": "Dr. Oetker Poland Sp. o.o.",
+      "tip": "EU",
+      "idPosiljateljaValue": "",
+      "zemljaValue": "71",
+      "adresa": "ul. Adm, Arenda Dickmana 14/15, 80-339 Gdańsk, Poland",
+      "vrstaMaterijalaValue": "23",
+      "materijalValue": "176",
+      "defaultLot": ""
+    }
+  ]
+}
